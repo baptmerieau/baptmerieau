@@ -18,7 +18,7 @@
 
 ## 📫 Me contacter
 - LinkedIn (à venir)
-- Mail : [ton adresse ici]
+- Mail : baptmerieau@gmail.com
 
 *Portfolio en construction 🚀*
 
