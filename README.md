@@ -1,4 +1,26 @@
-## Hi there 👋
+# Salut 👋 Moi c’est Baptiste
+
+🎓 Étudiant en BTS CIEL (Cybersécurité, Informatique et Électronique)  
+🇨🇦 Projet d’études et carrière au Canada (Montréal)  
+🔐 Passionné de cybersécurité, IA, automatisation, et dev réseau
+
+## 💻 Compétences clés
+- 🖥️ Réseaux & sécurité (Wireshark, Nmap, Metasploit)
+- 🐍 Python, bash, scripting Linux
+- ☁️ Linux, virtualisation, administration systèmes
+- 🤖 Débutant en machine learning et data
+
+## 🚧 Projets en cours
+- `ScanR` → Scanner réseau automatisé en Python
+- `Sniffit` → Analyse de trafic réseau avec Scapy
+- `LogSense` → Analyse intelligente de logs
+- `SecureBox` → Script de sécurisation Linux
+
+## 📫 Me contacter
+- LinkedIn (à venir)
+- Mail : [ton adresse ici]
+
+*Portfolio en construction 🚀*
 
 <!--
 **baptmerieau/baptmerieau** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
