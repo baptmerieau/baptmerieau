@@ -17,7 +17,7 @@
 - `SecureBox` → Script de sécurisation Linux
 
 ## 📫 Me contacter
-- LinkedIn (à venir)
+- LinkedIn https://www.linkedin.com/in/baptiste-merieau-30b596336/
 - Mail : baptmerieau@gmail.com
 
 *Portfolio en construction 🚀*
